@@ -1,0 +1,33 @@
+[Info]
+Name = "Rin_Tohsaka"   ;Name of character
+DisplayName = "Rin_Tohsaka";Name of character to display
+VersionDate = 04,14,2002    ;Version date of character (MM-DD-YYYY)
+MugenVersion = 04,14,2002   ;Version of M.U.G.E.N character works on
+Author = "kisaragiryuto&acha" ;Character author name ;Victim edit by mugenfutacharsmaker             
+Pal.Defaults = 1            ;Default palettes in order of preference
+
+[Files]
+Cmd      = rin.cmd       ;Command set
+Cns      = rin.cns       ;Constants
+St       = rin.cns       ;States
+St1      = AD&LA.cns
+St2      = helper.cns
+St3      = -2.cns
+St4      = ai.cns            ;AI
+St5      = config.txt
+Stcommon = common.cns        ;Common states
+Sprite   = rin.sff       ;Sprite
+Anim     = rin.air       ;Animation
+Sound    = rin.snd       ;Sound
+Pal1     = act/Rin01.act ;Palettes (can have up to 12)
+Pal2     = act/Rin02.act
+Pal3     = act/Rin03.act
+Pal4     = act/Rin04.act
+Pal5     = act/Rin05.act
+Pal6     = act/Rin01.act
+Pal7     = act/Rin01.act
+Pal8     = act/Rin01.act
+Pal9     = act/Rin01.act
+Pal10    = act/Rin01.act
+Pal11    = act/Rin01.act
+Pal12    = act/Rin01.act
